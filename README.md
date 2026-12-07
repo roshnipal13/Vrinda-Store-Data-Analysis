@@ -32,5 +32,7 @@ To analyze sales data and generate meaningful insights that can help understand 
 **Roshni Pal**
 
 Aspiring Data Analyst
+## 📊 Dashboard Preview
 
+![Vrinda Store Dashboard](Screenshot%202026-12-07%20124535.png)
 
